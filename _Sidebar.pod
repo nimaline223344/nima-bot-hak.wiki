@@ -1,3 +1,3 @@
 get install python3
 apt-get install python3-tz
-pip3 install rsa requests bs4 gtts humanfriendly googletrans thrift==0.11.0
+pip3 install rsa requests bs4 gtts humanfriendly googletrans thrift==0.11.0https://github.com/nimaline223344/nima-bot-hak.wiki.git
